@@ -7,14 +7,14 @@
  `monster-api$ php app/cli.php facebook access 10`
 
  - 서비스 목록
-  - facebook (페이스북/인스타그램/와츠앱 광고)
-  - google   (구글/유튜브 광고)
-  - kakao    (카카오 모먼트)
-  - naver    (네이버 검색광고 - 소멸예정)
+   - facebook (페이스북/인스타그램/와츠앱 광고)
+   - google   (구글/유튜브 광고)
+   - kakao    (카카오 모먼트)
+   - naver    (네이버 검색광고 - 소멸예정)
 
  - 명령
-  - access   (로그인 아이디에 연결된 광고 계정 끌어오기)
-  - insight  (광고 계정에 연결된 광고 정보 끌어오기)
+   - access   (로그인 아이디에 연결된 광고 계정 끌어오기)
+   - insight  (광고 계정에 연결된 광고 정보 끌어오기)
 
 
 ## 참조: crontab 설정 샘플
